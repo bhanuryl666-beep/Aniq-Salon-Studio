@@ -69,7 +69,7 @@ const defaultData: SalonData = {
   },
 };
 
-const dataDirectory = path.join(process.cwd(), ".data");
+const dataDirectory = process.env.DATA_DIR ?? path.join(process.cwd(), ".data");
 const dataFile = path.join(dataDirectory, "aniq-salon.json");
 let mutationQueue = Promise.resolve();
 
